@@ -13,7 +13,7 @@ class bcimagealiasInfo
     {
         return array(
             'Name' => "<a href='http://projects.ez.no/bcimagealias'>BC Image Alias</a>",
-            'Version' => "0.0.24",
+            'Version' => "0.0.25",
             'Copyright' => "Copyright (C) 1999 - 2012 <a href='http://brookinsconsulting.com'>Brookins Consulting</a> and <a href='http://ez.no'>eZ Systems AS</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"
