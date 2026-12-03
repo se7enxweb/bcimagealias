@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>BC Image Alias</name>
-        <version>0.0.25</version>
+        <version>0.0.26</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999 - 2012 &lt;a href='http://brookinsconsulting.com'&gt;Brookins Consulting&lt;/a&gt; and eZ Systems AS</copyright>
         <license>GNU General Public License</license>
         <info_url>http://projects.ez.no/bcimagealias</info_url>
