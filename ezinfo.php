@@ -13,8 +13,9 @@ class bcimagealiasInfo
     {
         return array(
             'Name' => "<a href='http://projects.ez.no/bcimagealias'>BC Image Alias</a>",
-            'Version' => "0.0.26",
+            'Version' => "0.0.27",
             'Official status' => "Approved",
+            'Description' => "Deprecated in Exponential 6.0.15: the kernel makes image aliases on demand (Setup &gt; Image aliases, ./console exp:image:alias). This is the final release, for Exponential 6.0.14 and earlier.",
             'Copyright' => "Copyright (C) 1999 - 2012 <a href='http://brookinsconsulting.com'>Brookins Consulting</a> and <a href='http://ez.no'>eZ Systems AS</a>",
             'Author' => "Brookins Consulting",
             'License' => "GNU General Public License"

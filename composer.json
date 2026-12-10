@@ -1,9 +1,9 @@
 {
     "name": "se7enxweb/bcimagealias",
-    "description": "eZ Publish Legacy extension which provides a simple solution for exporting all images stored in ezpublish to disk and from there to a content delivery network (CDN). Great for smart developers!",
+    "description": "Deprecated in Exponential 6.0.15: replaced by the kernel's on-demand image aliases. Final release, for Exponential 6.0.14 and earlier: creates, regenerates and removes image aliases per object, node or subtree.",
     "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "image", "alias", "export", "cdn", "extension", "cli" ],
-    "homepage": "https://github.com/se7enxweb/bcgmapslocation",
+    "homepage": "https://github.com/se7enxweb/bcimagealias",
     "license": "GPL-2.0+",
     "authors": [
         {
@@ -19,6 +19,7 @@
             "role": "Developer"
         }
     ],
+    "abandoned": "se7enxweb/exponential",
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",

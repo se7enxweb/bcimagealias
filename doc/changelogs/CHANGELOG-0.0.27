@@ -1,0 +1,10 @@
+CHANGELOG 0.0.27
+
+Final release. Deprecated in Exponential 6.0.15.
+
+- Updated: README states that the extension is deprecated in Exponential 6.0.15, whose kernel makes image aliases on demand (Setup > Image aliases, ./console exp:image:alias), with a table of what replaces each feature, links to the kernel documentation and the steps to move over
+- Updated: composer.json marks the package abandoned in favor of se7enxweb/exponential, with a deprecation description and the correct homepage
+- Updated: Version 0.0.27 in ezinfo.php and extension.xml, with a deprecation description
+- Added: Changelog for 0.0.27 in doc/changelogs/CHANGELOG-0.0.27
+
+The extension keeps working, unchanged, on Exponential 6.0.14 and earlier.

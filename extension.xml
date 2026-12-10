@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>BC Image Alias</name>
-        <version>0.0.26</version>
+        <version>0.0.27</version>
+        <description>Deprecated in Exponential 6.0.15: the kernel makes image aliases on demand (Setup &gt; Image aliases, ./console exp:image:alias). This is the final release, for Exponential 6.0.14 and earlier.</description>
         <status>approved</status>
         <copyright>Copyright (C) 1999 - 2012 &lt;a href='http://brookinsconsulting.com'&gt;Brookins Consulting&lt;/a&gt; and eZ Systems AS</copyright>
         <license>GNU General Public License</license>
